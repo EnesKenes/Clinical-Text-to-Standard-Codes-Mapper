@@ -1,5 +1,7 @@
 # Clinical Text to Standard Codes Mapper (using MetaMapLite)
 
+**This project requires licensed software (MetaMapLite and its database)**
+
 ## Overview
 
 This project is a clinical text processing tool that extracts medical conditions and medications from free-text clinical notes and maps them to standardized biomedical concepts using **MetaMapLite** and **UMLS terminologies**.
@@ -54,14 +56,8 @@ Download and extract:
 - `public_mm_lite_3.6.2rc8_binaryonly.zip`
 - A compatible UMLS dataset (e.g., 2022AA or 2022AB)
 
-Extract **both** into the same directory:
+Extract both files and ensure the final structure looks like:
 
-```bash
-unzip public_mm_lite_3.6.2rc8_binaryonly.zip
-unzip public_mm_data_lite_usabase_2022AA.zip
-```
-
-Ensure the final structure looks like:
 ```bash
 public_mm_lite/
 ├── metamaplite.sh
